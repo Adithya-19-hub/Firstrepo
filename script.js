@@ -1,11 +1,4 @@
-console.log("eoqjgpwegj;");
-
-function foo() {
-    console.log("foo");
+function addSum(a, b) { 
+    return a + b;
 }
-
-console.log("Adithya;");
-console.log("Adithya;");
-console.log("Adithya;");
-console.log("Adithya;");
-console.log("Adithya;");
+console.log(addSum(2,2));
