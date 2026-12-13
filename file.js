@@ -1,15 +1,5 @@
-let a = 10;
-while(a <50) {
-    console.log(a);
-    a++;
-}
+let arr = [1, 3, 3, 4];
 
-console.log("eoqjgpwegj;");
-console.log("eoqjgpwegj;");
-console.log("eoqjgpwegj;");
-console.log("eoqjgpwegj;");
-console.log("eoqjgpwegj;");
-console.log("eoqjgpwegj;");
-console.log("eoqjgpwegj;");
-console.log("eoqjgpwegj;");
-console.log("eoqjgpwegj;");
+for(let a = 0;a < arr.length;a++) {
+    console.log(arr[a]);
+}
