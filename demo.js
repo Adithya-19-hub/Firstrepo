@@ -5,4 +5,6 @@ while(a < 10) {
     a++;
 }
 
-console.log("In Fast-forward merge, git will not be creating new merge commit in commit history");
+if(0 < 11) {
+    console.log("correct");
+}
